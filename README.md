@@ -1,4 +1,4 @@
-# student-registrationStudent Registration System – Description
+Student Registration System – Description
 Developed a simple and beginner-friendly Student Registration System.
 Created a registration form to collect student details.
 Added input fields for:
